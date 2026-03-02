@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Datos personales (estados de cuenta y outputs generados)
+*.pdf
+*.csv
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
