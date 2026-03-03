@@ -1,4 +1,8 @@
-# itau-statement-parser
+# parser-resumen-itau
+
+[![CI](https://github.com/dcdeve/parser-resumen-itau/actions/workflows/ci.yml/badge.svg)](https://github.com/dcdeve/parser-resumen-itau/actions/workflows/ci.yml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Extrae transacciones de estados de cuenta VISA de Itaú Uruguay (PDF) y las exporta a CSV.
 

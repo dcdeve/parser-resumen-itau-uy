@@ -1,0 +1,24 @@
+[project]
+name = "parser-resumen-itau"
+version = "1.0.0"
+description = "Extrae y exporta a CSV las transacciones de los resúmenes VISA de Itaú Uruguay en formato PDF."
+authors = [{ name = "Dani Castillo", email = "netry005@gmail.com" }]
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pdfplumber==0.11.4",
+]
+
+[project.scripts]
+parser-resumen-itau = "parser:main"
+
+[project.urls]
+Repository = "https://github.com/dcdeve/parser-resumen-itau"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
